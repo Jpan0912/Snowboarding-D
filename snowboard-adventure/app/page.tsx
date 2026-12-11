@@ -3,21 +3,155 @@
 import { useState } from "react";
 
 const memories = [
-	{ month: "October 2025", label: "The Beginning" },
-	{ month: "November 2025", label: "Adventure Begins" },
-	{ month: "December 2025", label: "Winter Magic" },
-	{ month: "January 2026", label: "Snowplanet" },
-	{ month: "February 2026", label: "Together in Winter" },
-	{ month: "March 2026", label: "Spring Checkpoint" },
-	{ month: "April 2026", label: "April Adventure" },
-	{ month: "May 2026", label: "May Memories" },
-	{ month: "June 2026", label: "Summer Journey" },
-	{ month: "July 2026", label: "July Adventure" },
-	{ month: "August 2026", label: "August Days" },
-	{ month: "September 2026", label: "Autumn Approaches" },
-	{ month: "October 2026", label: "One Year" },
-	{ month: "November 2026", label: "Almost Home" },
-	{ month: "December 2026", label: "The Final Memory" },
+	{
+		month: "October 2025",
+		label: "Spring Beginnings",
+		description: "",
+		photos: [
+			"/photos/october-2025/IMG_7031.PNG",
+			"/photos/october-2025/IMG_9418.JPEG",
+			"/photos/october-2025/IMG_9684.PNG",
+		],
+	},
+	{
+		month: "November 2025",
+		label: "Spring Adventure",
+		description: "",
+		photos: [
+			"/photos/november-2025/F34DB395-A8EE-4D8D-A5DE-3F1B1FCC6EEE.JPEG",
+			"/photos/november-2025/IMG_0188.JPEG",
+			"/photos/november-2025/IMG_0300.JPEG",
+		],
+	},
+	{
+		month: "December 2025",
+		label: "Summer Magic",
+		description: "",
+		photos: [
+			"/photos/december-2025/IMG_0413.PNG",
+			"/photos/december-2025/IMG_0460.JPEG",
+			"/photos/december-2025/IMG_0609.MP4",
+		],
+	},
+	{
+		month: "January 2026",
+		label: "Peak of Summer",
+		description: "",
+		photos: [
+			"/photos/january-2026/IMG_1376_still.JPEG",
+			"/photos/january-2026/IMG_1540.JPEG",
+			"/photos/january-2026/IMG_2080.JPEG",
+		],
+	},
+	{
+		month: "February 2026",
+		label: "Summer Together",
+		description: "",
+		photos: [
+			"/photos/february-2026/IMG_2710.JPEG",
+			"/photos/february-2026/IMG_3012.JPEG",
+			"/photos/february-2026/IMG_3175.JPEG",
+		],
+	},
+	{
+		month: "March 2026",
+		label: "Autumn Checkpoint",
+		description: "",
+		photos: [
+			"/photos/march-2026/IMG_3413.JPEG",
+			"/photos/march-2026/IMG_3612.JPEG",
+			"/photos/march-2026/5B9AD340-3CAC-4FC8-A0BB-B91B08FDD1E8.MP4",
+		],
+	},
+	{
+		month: "April 2026",
+		label: "Autumn Adventure",
+		description: "",
+		photos: [
+			"/photos/april-2026/IMG_3875.JPEG",
+			"/photos/april-2026/IMG_3977.JPEG",
+			"/photos/april-2026/63530D44-95ED-4BE9-AD3A-3E312A047CB9.MP4",
+		],
+	},
+	{
+		month: "May 2026",
+		label: "Golden Autumn",
+		description: "",
+		photos: [
+			"/photos/may-2026/att.89LklBPUxKtj7s27LzdtgUC1N0dz1cPldUAN6_2F2ns.JPEG",
+			"/photos/may-2026/IMG_4426.JPEG",
+			"/photos/may-2026/IMG_4529.JPEG",
+		],
+	},
+	{
+		month: "June 2026",
+		label: "Winter Journey",
+		description: "",
+		photos: [
+			"/photos/june-2026/285.JPEG",
+			"/photos/june-2026/IMG_4651.MP4",
+			"/photos/june-2026/IMG_4779.JPEG",
+		],
+	},
+	{
+		month: "July 2026",
+		label: "Winter Adventure",
+		description: "",
+		photos: [
+			"/photos/july-2026/IMG_5258.PNG",
+			"/photos/july-2026/IMG_5389.JPEG",
+			"/photos/july-2026/C9DC49C6-E7FE-4798-B7D1-75D14837A365.mp4",
+		],
+	},
+	{
+		month: "August 2026",
+		label: "Cozy Winter Days",
+		description: "",
+		photos: [
+			"/photos/august-2026/IMG_5631.JPEG",
+			"/photos/august-2026/IMG_5742.JPEG",
+			"/photos/august-2026/IMG_5552.MP4",
+		],
+	},
+	{
+		month: "September 2026",
+		label: "Spring Approaches",
+		description: "",
+		photos: [
+			"/photos/september-2026/IMG_5822.JPEG",
+			"/photos/september-2026/IMG_5831.JPEG",
+			"/photos/september-2026/A6D272B0-3C3B-49A7-9D14-65ED6B69092F.mp4",
+		],
+	},
+	{
+		month: "October 2026",
+		label: "Spring One Year",
+		description: "",
+		photos: [
+			"/photos/october-2026/IMG_6397.PNG",
+			"/photos/october-2026/IMG_6422.PNG",
+			"/photos/october-2026/IMG_6455.MP4",
+		],
+	},
+	{
+		month: "November 2026",
+		label: "Spring Almost Home",
+		description: "",
+		photos: [
+			"/photos/november-2026/IMG_6577.MP4",
+			"/photos/november-2026/IMG_6711.MP4",
+			"/photos/november-2026/IMG_6891.JPEG",
+		],
+	},
+	{
+		month: "December 2026",
+		label: "Summer Finale",
+		description: "",
+		photos: [
+			"/photos/december-2026/IMG_6958.JPEG",
+			"/photos/december-2026/IMG_6960.JPEG",
+		],
+	},
 ];
 
 const segmentSize = 6;
@@ -99,7 +233,7 @@ export default function Home() {
 				<section className="start-content">
 					<div className="pixel-snowflake" aria-hidden="true">❄</div>
 					<p className="start-kicker">A ONE-YEAR ADVENTURE</p>
-					<h1>LOVEBOARD</h1>
+					<h1>ANNIVERSARY</h1>
 					<h2>ADVENTURE</h2>
 
 					<button className="press-start" onClick={() => setStarted(true)}>
@@ -132,7 +266,7 @@ export default function Home() {
 					← TITLE
 				</button>
 				<div>
-					<span>LOVEBOARD</span>
+					<span>ANNIVERSARY</span>
 					<strong>YEAR ONE</strong>
 				</div>
 				<div className="progress-copy">
@@ -151,13 +285,22 @@ export default function Home() {
 						src="/background/mountain_background.png"
 						alt="Snowy pixel mountain valley"
 					/>
+					<div className="ground-band" aria-hidden="true" />
 					<div className="snow-slope" aria-hidden="true" />
+					<div className="snow-cap" aria-hidden="true" />
 
 					{segment === 0 && <div className="summit">✦ START</div>}
 
 					{segment === 2 && (
 						<div className="cabin" aria-label="Cozy cabin">⌂</div>
 					)}
+
+					<div className="forest forest-left" aria-hidden="true">
+						{Array.from({ length: 7 }, (_, index) => <span key={index}>▲</span>)}
+					</div>
+					<div className="forest forest-right" aria-hidden="true">
+						{Array.from({ length: 6 }, (_, index) => <span key={index}>▲</span>)}
+					</div>
 
 					<svg className="trail" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
 						<polyline
@@ -189,11 +332,47 @@ export default function Home() {
 								className={`checkpoint ${globalIndex === progress ? "active" : ""} ${globalIndex < progress ? "complete" : ""}`}
 								style={{ top: position.top, left: position.left }}
 								key={memory.month}
+								role="button"
+								tabIndex={0}
+								onClick={() => setProgress(globalIndex)}
+								onKeyDown={(event) => {
+									if (event.key === "Enter" || event.key === " ") {
+										event.preventDefault();
+										setProgress(globalIndex);
+									}
+								}}
 							>
 								<span className="checkpoint-marker">
 									{globalIndex < progress ? "✓" : globalIndex + 1}
 								</span>
 								<span className="checkpoint-name">{memory.month}</span>
+
+								{index % 2 === 0 && (
+									<img
+										className="checkpoint-animal"
+										src={index % 4 === 0
+											? "/decorations/pixel-fox-skier.svg"
+											: "/decorations/pixel-bear-snowboarder.svg"}
+										alt=""
+									/>
+								)}
+
+								{memory.month === "October 2026" && (
+									<div className="checkpoint-pumpkin" aria-label="Halloween pumpkin">
+										<span className="pumpkin-eye pumpkin-eye-left" />
+										<span className="pumpkin-eye pumpkin-eye-right" />
+										<span className="pumpkin-smile" />
+									</div>
+								)}
+
+								{(memory.month === "December 2025" || memory.month === "December 2026") && (
+									<div className="checkpoint-christmas-tree" aria-label="Christmas tree">
+										<span className="tree-star">★</span>
+										<span className="tree-light tree-light-one" />
+										<span className="tree-light tree-light-two" />
+										<span className="tree-light tree-light-three" />
+									</div>
+								)}
 							</div>
 						);
 					})}
@@ -223,6 +402,13 @@ export default function Home() {
 					>
 						🏂 <span>❤</span> 🏂
 					</div>
+
+					<div className="pixel-village" aria-label="Snowy pixel village at the base of the mountain">
+						<div className="sprite-house sprite-house-1" />
+						<div className="sprite-house sprite-house-2" />
+						<div className="sprite-house sprite-house-3" />
+						<div className="sprite-house sprite-house-4" />
+					</div>
 				</div>
 
 				<div className="segment-navigation">
@@ -237,15 +423,50 @@ export default function Home() {
 					{cabinReached ? "The Summit Cabin" : progress < 0 ? "Start Here" : currentMemory?.month}
 				</p>
 				<h3>
-					{cabinReached ? "One Year Together" : progress < 0 ? "Loveboard Adventure" : currentMemory?.label}
+					{cabinReached ? "We made it gang!!! 😎😎😎" : progress < 0 ? "Anniversary" : currentMemory?.label}
 				</h3>
+
+				{progress < 0 && !cabinReached && (
+					<div className="start-anniversary-gifs">
+						<img className="start-anniversary-gif" src="/background/colmillosdulces-sweetfangs.gif" alt="Sweet sleeping cat animation" />
+						<img className="start-anniversary-gif" src="/background/jerry-dance.gif" alt="Jerry dancing" />
+						<img className="start-anniversary-gif" src="/background/knuckle-x-sonic-humping.gif" alt="Funny character animation" />
+						<img className="start-anniversary-gif" src="/background/vibing-waddle-dee.gif" alt="Vibing Waddle Dee" />
+					</div>
+				)}
+
+				{currentMemory && !cabinReached && (
+					<div className="memory-photos" aria-label={`${currentMemory.photos.length} media items from ${currentMemory.month}`}>
+						{/* Media files are loaded from the matching month folder. */}
+						{currentMemory.photos.map((photo, index) => (
+							<div className={`memory-photo`} key={photo}>
+								{/* eslint-disable-next-line @next/next/no-img-element */}
+								{/\.mp4$/i.test(photo) ? (
+									<video
+										src={photo}
+										controls
+										playsInline
+										aria-label={`${currentMemory.month} memory ${index + 1}`}
+									/>
+								) : (
+									<img
+										src={photo}
+										alt={`${currentMemory.month} memory ${index + 1}`}
+										onError={(event) => { event.currentTarget.style.display = "none"; }}
+									/>
+								)}
+							</div>
+						))}
+					</div>
+				)}
+
 				<p>
-					{/* TODO: Add your personal memory for this checkpoint. */}
+					{/* TODO: Replace this text with the personal story for this month. */}
 					{cabinReached
-						? "A whole year of memories, carved into the mountain."
+						? "A whole year of memories, carved into the mountain.\n\nHappy One Year Anniversary Manqi Bao babe guy!, thank you for being there for me and always supporting me this year. I love you so much bao guy. 😁🥰"
 						: progress < 0
-							? "Begin the journey from October 2025."
-							: "Add your favourite memory from this month here."}
+							? "Omg Wow Bao!!! 那么快就一年！！！"
+							: currentMemory?.description}
 				</p>
 
 				<button
@@ -261,6 +482,14 @@ export default function Home() {
 								? "RIDE TO THE CABIN →"
 								: "RIDE TO NEXT MEMORY →"}
 				</button>
+
+				{cabinReached && (
+					<img
+						className="cabin-anniversary-photo"
+						src="/photos/Lucia Jason.JPG"
+						alt="Lucia and Jason"
+					/>
+				)}
 			</aside>
 		</main>
 	);

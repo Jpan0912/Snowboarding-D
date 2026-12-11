@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Loveboard Adventure",
+  title: "Anniversary",
   description: "A one-year anniversary snowboard adventure.",
 };
 
